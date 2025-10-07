@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="d80b416e-e833-4313-9c40-9044a9a11181" name="company-linux" url="http://www.company.ayano.web.bbq">
+        <fileTransfer rootFolder="/var/www/company" accessType="SFTP" host="www.ayano.web.bbq" port="22" sshConfigId="24d09006-cf3f-4695-9c67-c4a6c7511d9b" sshConfig="ayano@www.ayano.web.bbq:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" isUseSudo="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="46dec53e-50ab-48ee-90f5-94ea77592ee9" name="xampp-local" url="http://localhost">
+        <fileTransfer mountedRoot="C:\xampp\htdocs" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>

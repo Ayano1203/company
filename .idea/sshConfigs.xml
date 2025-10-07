@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" host="www.ayano.web.bbq" id="24d09006-cf3f-4695-9c67-c4a6c7511d9b" port="22" nameFormat="DESCRIPTIVE" username="ayano" useOpenSSHConfig="true" />
+    </configs>
+  </component>
+</project>
