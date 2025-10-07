@@ -26,6 +26,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     </html>
 
     <?php
+
+
 }elseif ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $fname = $_POST['fname'];;
     $lname = $_POST['lname'];
